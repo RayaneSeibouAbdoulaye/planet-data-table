@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Tableau des données des planètes</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Tableau des données des planètes</h1>
+        <table>
+            <caption>
+                Données sur les planètes de notre système solaire (Faits planétaires tirés de la
+                <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">Fiche d'information planétaire de la NASA - Indicateurs</a>
+                ).
+            </caption>
+            <colgroup>
+                <col span="2">
+                <col class="column-border">
+            </colgroup>
+            <thead>
+                <tr>
+                    <td colspan="2"></td>
+                    <th scope="col">Nom</th>
+                    <th scope="col">
+                        Masse (10
+                        <sup>24</sup>
+                        kg)
+                    </th>
+                    <th scope="col">Diamètre (km)</th>
+                    <th scope="col">
+                        Densité (kg/m
+                        <sup>3</sup>
+                        )
+                    </th>
+                    <th scope="col">
+                        Gravité (m/s
+                        <sup>2</sup>
+                        )
+                    </th>
+                    <th scope="col">Durée du jour (en heures)</th>
+                    <th scope="col">
+                        Distance du Soleil (10
+                        <sup>6</sup>
+                        km)
+                    </th>
+                    <th scope="col">Température moyenne (°C)</th>
+                    <th scope="col">Nombre de lunes</th>
+                    <th scope="col">Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th rowspan="4" colspan="2" scope="rowgroup">Planètes telluriques</th>
+                    <th scope="row">Mercure</th>
+                    <td>0,330</td>
+                    <td>4 879</td>
+                    <td>5 427</td>
+                    <td>3,7</td>
+                    <td>4 222,6</td>
+                    <td>57,9</td>
+                    <td>167</td>
+                    <td>0</td>
+                    <td>La plus proche du Soleil</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vénus</th>
+                    <td>4,87</td>
+                    <td>12 104</td>
+                    <td>5 243</td>
+                    <td>8,9</td>
+                    <td>2 802,0</td>
+                    <td>108,2</td>
+                    <td>464</td>
+                    <td>0</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th scope="row">Terre</th>
+                    <td>5,97</td>
+                    <td>12 756</td>
+                    <td>5 514</td>
+                    <td>9,8</td>
+                    <td>24,0</td>
+                    <td>149,6</td>
+                    <td>15</td>
+                    <td>1</td>
+                    <td>Notre monde</td>
+                </tr>
+                <tr>
+                    <th scope="row">Mars</th>
+                    <td>0,642</td>
+                    <td>6 792</td>
+                    <td>3 933</td>
+                    <td>3,7</td>
+                    <td>24,7</td>
+                    <td>227,9</td>
+                    <td>-65</td>
+                    <td>2</td>
+                    <td>La planète rouge</td>
+                </tr>
+                <tr>
+                    <th rowspan="4" scope="rowgroup">Planètes joviennes</th>
+                    <th rowspan="2" scope="rowgroup">Géantes gazeuses</th>
+                    <th scope="row">Jupiter</th>
+                    <td>1 898</td>
+                    <td>142 984</td>
+                    <td>1 326</td>
+                    <td>23,1</td>
+                    <td>9,9</td>
+                    <td>778,6</td>
+                    <td>-110</td>
+                    <td>67</td>
+                    <td>La plus grande planète</td>
+                </tr>
+                <tr>
+                    <th scope="row">Saturne</th>
+                    <td>568</td>
+                    <td>120 536</td>
+                    <td>687</td>
+                    <td>9,0</td>
+                    <td>10,7</td>
+                    <td>1 433,5</td>
+                    <td>-140</td>
+                    <td>62</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th rowspan="2" scope="rowgroup">Planètes glacées</th>
+                    <th scope="row">Uranus</th>
+                    <td>86,8</td>
+                    <td>51 118</td>
+                    <td>1 271</td>
+                    <td>8,7</td>
+                    <td>17,2</td>
+                    <td>2 872,5</td>
+                    <td>-195</td>
+                    <td>27</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th scope="row">Neptune</th>
+                    <td>102</td>
+                    <td>49 528</td>
+                    <td>1 638</td>
+                    <td>11,0</td>
+                    <td>16,1</td>
+                    <td>4 495,1</td>
+                    <td>-200</td>
+                    <td>14</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th colspan="2" scope="rowgroup">Planètes naines</th>
+                    <th scope="row">Pluton</th>
+                    <td>0,0146</td>
+                    <td>2 370</td>
+                    <td>2 095</td>
+                    <td>0,7</td>
+                    <td>153,3</td>
+                    <td>5 906,4</td>
+                    <td>-225</td>
+                    <td>5</td>
+                    <td>
+                        Déclassée en tant que planète en 2006, mais cela
+                        <a href="https://www.usatoday.com/story/tech/2014/10/02/pluto-planet-solar-system/16578959/">
+                            reste controversé
+                        </a
+        >
+                        .
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
